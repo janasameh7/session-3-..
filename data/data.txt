@@ -1,0 +1,3 @@
+Jana
+Gendy2004
+mongodb+srv://Jana:<db_password>@cluster0.pou7xmm.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0
